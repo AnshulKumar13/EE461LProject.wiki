@@ -1,1 +1,1 @@
-Sprint Velocity:
+Sprint Velocity: 4 hours per week of development.
